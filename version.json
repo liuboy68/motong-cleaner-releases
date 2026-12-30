@@ -1,5 +1,5 @@
 {
-  "version": "1.4.6",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.6/motong-cleaner-v1.4.6.apk",
-  "notes": "更新弹窗只能点按钮关闭；App内下载直接安装"
+  "version": "1.4.7",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.7/motong-cleaner-v1.4.7.apk",
+  "notes": "扫描白名单防系统文件；AI全量分析进度条；全选删除全量进度"
 }
