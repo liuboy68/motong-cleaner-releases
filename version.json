@@ -1,5 +1,5 @@
 {
-  "version": "1.4.5",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.5/motong-cleaner-v1.4.5.apk",
-  "notes": "扫描只扫用户目录排除系统目录；新增AI分析与AI配置"
+  "version": "1.4.6",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.6/motong-cleaner-v1.4.6.apk",
+  "notes": "更新弹窗只能点按钮关闭；App内下载直接安装"
 }
