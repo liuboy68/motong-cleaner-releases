@@ -1,5 +1,6 @@
 {
-  "version": "1.5.2",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.5.2/motong-cleaner-v1.5.2.apk",
-  "notes": "自定义路径可添加云盘/应用数据目录(弹确认)；更新检查与下载加国内镜像多源兜底，无代理也能更新"
+  "version": "1.6.0",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.0/motong-cleaner-v1.6.0.apk",
+  "changelog": "大版本：首页/文件页一行2个方块，一键清理；新增垃圾/QQ/短视频/音乐专清、视频压缩、隐私清理、通知收纳、存储分析、相似照片、耗电分析、应用管理、卸载残留、保护名单、定时提醒、桌面小组件；打开App自动提醒更新，保留过的照片不再出现",
+  "notes": "大版本：首页/文件页一行2个方块，一键清理；新增垃圾/QQ/短视频/音乐专清、视频压缩、隐私清理、通知收纳、存储分析、相似照片、耗电分析、应用管理、卸载残留、保护名单、定时提醒、桌面小组件；打开App自动提醒更新，保留过的照片不再出现"
 }
