@@ -1,5 +1,5 @@
 {
-  "version": "1.4.8",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.8/motong-cleaner-v1.4.8.apk",
-  "notes": "运行日志；AI带完整相对路径；顶部按钮等高单行；联网分析拆批降失败"
+  "version": "1.4.9",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.9/motong-cleaner-v1.4.9.apk",
+  "notes": "日志逐条记扫描路径与AI结果；扫描收紧应用数据；修复相册排版"
 }
