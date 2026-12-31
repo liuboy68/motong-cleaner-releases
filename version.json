@@ -1,5 +1,5 @@
 {
-  "version": "1.6.3",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.3/motong-cleaner-v1.6.3.apk",
-  "changelog": "修分类全过滤整页归零，扫描恢复显示；排序保存改底部悬浮条；摇动拖动更顺滑。"
+  "version": "1.6.4",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.4/motong-cleaner-v1.6.4.apk",
+  "changelog": "排序去抖动：长按直接拖动；被拖卡片完整浮起不重叠不变形，其他卡片平滑让位；底部保存/取消保留。"
 }
