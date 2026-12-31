@@ -1,5 +1,5 @@
 {
-  "version": "1.4.9",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.4.9/motong-cleaner-v1.4.9.apk",
-  "notes": "日志逐条记扫描路径与AI结果；扫描收紧应用数据；修复相册排版"
+  "version": "1.5.0",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.5.0/motong-cleaner-v1.5.0.apk",
+  "notes": "Download可扫yaml/音乐源标别动；根目录配置不推；云盘目录不进；更新下载重试断点校验"
 }
