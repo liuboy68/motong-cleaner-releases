@@ -1,5 +1,5 @@
 {
-  "version": "1.5.1",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.5.1/motong-cleaner-v1.5.1.apk",
-  "notes": "自定义扫描路径（我的-自定义扫描路径）；yaml重名后缀(1)也标别动"
+  "version": "1.5.2",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.5.2/motong-cleaner-v1.5.2.apk",
+  "notes": "自定义路径可添加云盘/应用数据目录(弹确认)；更新检查与下载加国内镜像多源兜底，无代理也能更新"
 }
