@@ -1,5 +1,5 @@
 {
-  "version": "1.6.5",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.5/motong-cleaner-v1.6.5.apk",
-  "changelog": "首页小建议间距统一；卸载立刻消失；深度卸载清残留；排序dock=确定保存、垃圾桶=取消，去悬浮条。"
+  "version": "1.6.6",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.6/motong-cleaner-v1.6.6.apk",
+  "changelog": "排序dock=确定保存、垃圾桶=取消，去悬浮条；含首页间距统一、卸载立刻消失、深度卸载清残留。"
 }
