@@ -1,5 +1,5 @@
 {
-  "version": "1.6.6",
-  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.6/motong-cleaner-v1.6.6.apk",
-  "changelog": "排序dock=确定保存、垃圾桶=取消，去悬浮条；含首页间距统一、卸载立刻消失、深度卸载清残留。"
+  "version": "1.6.7",
+  "download_url": "https://github.com/liuboy68/motong-cleaner-releases/releases/download/v1.6.7/motong-cleaner-v1.6.7.apk",
+  "changelog": "云手机实测修复：激活版本同步、应用管理含本应用、检查更新有反馈、一键清理先看清单、系统日志排除、垃圾桶进回收站、返回回首页、存储口径修正。"
 }
